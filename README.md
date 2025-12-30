@@ -1,4 +1,5 @@
-![Banner]([https://your-image-link.png](https://www.canva.com/design/DAG8_2D9O2w/ZgD6aWZK8lJmmkemzly0Dg/edit?utm_content=DAG8_2D9O2w&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton))
+![Banner]([https://your-image-link.png](https://raw.githubusercontent.com/leviarista/github-profile-header-generator/main/social/examples/example-2.png))
+
 # Hi 👋, I'm Maiasha Sultana  
 ### Full-Stack Web Developer
 I’m a passionate Web Developer who loves building modern, user-friendly web applications.  
